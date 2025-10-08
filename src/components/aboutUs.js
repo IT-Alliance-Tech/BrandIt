@@ -1,6 +1,9 @@
 import Head from "next/head";
 import Link from "next/link";
-import styles from "../styles/aboutUs.module.css"; // CSS file
+import styles from "../styles/aboutUs.module.css"; // CSS module
+
+// Import the background image
+import bgImage from "../../public/background.png"; // ⬅️ Put your orange image here
 
 export default function AboutUs() {
   return (
@@ -12,7 +15,10 @@ export default function AboutUs() {
 
       <main className={styles.main}>
         {/* ✅ About Section */}
-        <section className={styles.aboutSection}>
+        <section
+          className={styles.aboutSection}
+          style={{ backgroundImage: `url(${bgImage.src})` }}
+        >
           <div className={styles.container}>
             <h2 className={styles.title}>About Prakruthi Minerals</h2>
             <p className={styles.text}>

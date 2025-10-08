@@ -1,0 +1,219 @@
+.main {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #222;
+  background-color: #fff;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background-color: #ff5a1f;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  animation: fadeDown 1.2s ease;
+}
+
+.header p {
+  font-size: 16px;
+  animation: fadeUp 1.2s ease;
+}
+
+/* ===== GENERAL SECTIONS ===== */
+.section {
+  padding: 80px 50px;
+  overflow: visible;
+}
+
+.fullWidth {
+  width: 100%;
+  max-width: none;
+}
+
+.orange {
+  background: linear-gradient(to bottom right, #fff4ed, #ffe7db);
+}
+
+/* ===== ALIGNMENT SECTIONS ===== */
+.alignSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.textBlock {
+  flex: 1;
+  max-width: 600px;
+}
+
+.textBlock h2 {
+  color: #ff5a1f;
+  font-size: 28px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.textBlock h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 60px;
+  height: 4px;
+  background-color: #ff6a1f;
+  border-radius: 2px;
+}
+
+.subtitle {
+  color: #555;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.desc {
+  color: #333;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ===== GLASS BOTTLE COLLAGE ===== */
+.glassSection {
+  background: linear-gradient(to bottom right, #fef9f7, #fff);
+  position: relative;
+}
+
+.collageGrid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  flex-wrap: nowrap;
+  margin-top: 30px;
+}
+
+.collageGrid .imageBox {
+  position: absolute;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+/* Floating animation */
+.animateFloat {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(-1deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(-1deg); }
+}
+
+/* ===== IMAGE GRID FOR OTHER SECTIONS ===== */
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  flex: 1;
+}
+
+.imageBox {
+  display: flex;
+  justify-content: center;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.productImg {
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.productImg:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(255, 90, 31, 0.4);
+}
+
+/* ===== FEATURES ===== */
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+}
+
+.features li {
+  background: #ffe3d3;
+  border-left: 5px solid #ff6a1f;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* ===== 20L JAR ===== */
+.jarDesign .imageBox {
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(80px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-80px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Animation classes */
+.animateSlideLeft {
+  opacity: 0;
+  animation: slideLeft 1s ease forwards;
+}
+
+.animateSlideRight {
+  opacity: 0;
+  animation: slideRight 1s ease forwards;
+}
+
+.animateZoom {
+  opacity: 0;
+  animation: zoomIn 1s ease forwards;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .alignSection { flex-direction: column; text-align: center; }
+  .imageGrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 20px; }
+  .imageGrid { grid-template-columns: 1fr; }
+}

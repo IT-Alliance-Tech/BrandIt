@@ -1,76 +1,72 @@
 "use client";
-import React, { useState, useEffect } from "react";
+import React from "react";
 import Image from "next/image";
 import styles from "../styles/glassBottle.module.css";
-
-// Import images from assets (not public folder)
-import bottle1 from "../../public/heroSection.png";
-import bottle2 from "../../public/heroSection.png";
-import bottle3 from "../../public/heroSection.png";
-import bottle4 from "../../public/heroSection.png";
-
-const images = [bottle1, bottle2, bottle3, bottle4];
+import bottleImage from "../../public/herosection.png"; // replace with your bottle image
+import bgImage from "../../public/background.png"; // replace with your background image
 
 const GlassBottle = () => {
-  const [current, setCurrent] = useState(0);
-
-  // Auto slide every 4s
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % images.length);
-    }, 4000);
-    return () => clearInterval(interval);
-  }, []);
-
-  const handleDotClick = (index) => {
-    setCurrent(index);
-  };
-
   return (
-    <section className={styles.section}>
-      {/* Left Side - Text */}
-      <div className={styles.textBox}>
-        <h2 className={styles.heading}>Why Our Glass Bottle ?</h2>
-        <p>
-          ▶ <b>BrandIT</b> glass water bottles are crafted from the finest mineral glass,
-          ensuring a pure, refreshing taste while being eco-friendly. Elevate
-          your hydration experience with a blend of nature’s purity and elegant style.
-        </p>
-        <p>
-          ▶ At <b>BrandIT</b>, our commitment to safety and quality is paramount,
-          especially when it comes to packaging products that come into contact with consumables.
-        </p>
-        <p>
-          ▶ Food-grade ink is specifically designed to meet stringent safety standards.
-          BrandIT provides food-grade premium roll-on pilfer-proof aluminum caps.
-        </p>
-        <p>
-          ▶ ROPP caps provide tamper-evidence, leaving visible signs of tampering.
-          They are recyclable and eco-friendly.
-        </p>
-      </div>
+    <section
+      className={`${styles.mainSection} ${styles.fadeIn}`}
+      style={{ backgroundImage: `url(${bgImage.src})` }}
+    >
+      <div className={styles.contentContainer}>
+        {/* LEFT SIDE */}
+        <div className={`${styles.left} ${styles.fadeInLeft}`}>
+          <h2 className={styles.heading}>
+            Prakruthi Mineral: Event & Celebration Bottles
+          </h2>
+          <p className={styles.subHeading}>Make Every Event Memorable</p>
 
-      {/* Right Side - Slider Images */}
-      <div className={styles.imageBox}>
-        {images.map((img, index) => (
+          <div className={styles.lineTextContainer}>
+            <div className={styles.verticalLine}></div>
+            <p className={styles.text}>
+              Prakruthi Minerals, based in the heart of Bengaluru, is dedicated
+              to offering the purest mineral <b>Glass water bottles</b> in
+              300ml, 500ml, and 750ml. Our mission is to bring you closer to
+              nature by ensuring every sip of water is as refreshing and clean
+              as intended by the earth itself.
+            </p>
+          </div>
+        </div>
+
+        {/* MIDDLE IMAGE */}
+        <div className={`${styles.middle} ${styles.fadeIn}`}>
+          {/* NEW CENTRAL HEADING ABOVE IMAGE */}
+          <div className={styles.centralHeadingContainer}>
+            <h3>
+              <span className={styles.whiteText}>Premium Glass Water Bottle</span>{" "}
+              – Experience purity and elegance in every sip.
+            </h3>
+          </div>
+
           <Image
-            key={index}
-            src={img}
-            alt={`Bottle ${index + 1}`}
-            className={`${styles.image} ${index === current ? "active" : ""}`}
-            fill
+            src={bottleImage}
+            alt="Premium Glass Water Bottles"
+            className={styles.bottleImage}
+            priority
           />
-        ))}
+          <button className={styles.readMoreBtn}>Read More</button>
+        </div>
 
-        {/* Dots Navigation */}
-        <div className={styles.dots}>
-          {images.map((_, index) => (
-            <div
-              key={index}
-              className={`${styles.dot} ${index === current ? "active" : ""}`}
-              onClick={() => handleDotClick(index)}
-            />
-          ))}
+        {/* RIGHT SIDE */}
+        <div className={`${styles.right} ${styles.fadeInRight}`}>
+          <p className={styles.rightHeading}>
+            <b>Alkaline water</b> is a type of water that has a higher pH level
+            than regular drinking water, typically ranging from 8 to 9 on the pH
+            scale. It often contains natural minerals such as calcium,
+            potassium, and magnesium, which are believed to help neutralize acid
+            in the body.
+          </p>
+
+          <ul className={styles.features}>
+            <li>Elegant bottle silhouettes and sizes</li>
+            <li>Tailored touch for every celebration</li>
+            <li>Bespoke labels echo your theme</li>
+            <li>Opulent caps – gold, copper, silver</li>
+            <li>Seamless bulk fulfillment and delivery</li>
+          </ul>
         </div>
       </div>
     </section>

@@ -1,0 +1,123 @@
+.customizedSection {
+  position: relative;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #333; /* Dark text for visibility */
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* Slightly darker overlay for more visible background image */
+.overlay {
+  background: rgba(255, 255, 255, 0.9); /* increased white opacity */
+  padding: 100px 10%;
+}
+
+.contentContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* ✅ Right side text */
+.textContent {
+  flex: 1;
+  min-width: 320px;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: 600;
+  color: #ff7a00;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.pointsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pointItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.pointItem:hover {
+  transform: translateX(5px);
+}
+
+.arrow {
+  color: #ff7a00;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ✅ Left side image */
+.imageContainer {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ✅ Increased image size */
+.bottleImage {
+  max-width: 520px; /* previously 400px */
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  transition: transform 0.4s ease;
+}
+
+.bottleImage:hover {
+  transform: scale(1.05);
+}
+
+.buttonContainer {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.readMoreBtn {
+  background-color: #ff7a00;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.readMoreBtn:hover {
+  background-color: #ff9a2b;
+  transform: translateY(-3px);
+}
+
+/* ✅ Responsive Adjustments */
+@media (max-width: 900px) {
+  .contentContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imageContainer {
+    margin-top: 40px;
+  }
+
+  .bottleImage {
+    max-width: 400px;
+  }
+}

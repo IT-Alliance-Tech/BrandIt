@@ -1,114 +1,231 @@
-.section {
-  display: flex;
-  align-items: stretch; /* Left and right same height */
-  justify-content: space-between;
-  gap: 40px;
-  padding: 60px 8%;
-  background: #000;
+.mainSection {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: #fff;
+  padding: 80px 0;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+.contentContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  width: 90%;
+  margin: 0 auto;
   flex-wrap: wrap;
 }
 
-.textBox {
+/* === LEFT SIDE === */
+.left {
   flex: 1;
-  min-width: 320px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  max-width: 33%;
 }
 
 .heading {
-  font-size: 28px;
-  font-weight: bold;
-  color: #ff6600;
-  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
 }
 
-.textBox p {
-  margin-bottom: 16px;
-  line-height: 1.6;
+.subHeading {
+  font-size: 16px;
+  color: #fff;
+  margin-top: 8px;
+  font-weight: 500;
 }
 
-.imageBox {
-  flex: 1;
-  min-width: 280px;
-  max-width: 400px;
-  position: relative;
-  overflow: hidden;
+.lineTextContainer {
   display: flex;
-  justify-content: center;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+.verticalLine {
+  width: 4px;
+  background-color: #0026ff; /* 🔵 Blue vertical line */
+  margin-right: 15px;
+  border-radius: 2px;
+}
+
+.text {
+  font-size: 15px;
+  color: #fff;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* === MIDDLE IMAGE === */
+.middle {
+  flex: 1;
+  text-align: center;
+  position: relative;
+  margin-top: 30px; /* move image a little down */
+}
+
+/* CENTRAL HEADING ABOVE IMAGE */
+.centralHeadingContainer {
+  text-align: center;
+  margin-bottom: 20px; /* spacing between heading and image */
+}
+
+.centralHeadingContainer h3 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #000; /* paragraph color */
+}
+
+.centralHeadingContainer .whiteText {
+  color: #fff; /* white for main heading */
+}
+
+.bottleImage {
+  width: 100%;
+  max-width: 480px;
+  max-height: 600px;
+  object-fit: contain;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.6s ease;
+  margin-bottom: 30px;
+}
+
+.bottleImage:hover {
+  transform: scale(1.05);
+}
+
+/* === READ MORE BUTTON === */
+.readMoreBtn {
+  margin-top: 70px; /* move button a little down */
+  background-color: #ffffff;
+  color: #000;
+  border: none;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.readMoreBtn:hover {
+  background-color: #ff6a00;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* === RIGHT SIDE === */
+.right {
+  flex: 1;
+  max-width: 33%;
+}
+
+.rightHeading {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #fff;
+  text-align: justify;
+}
+
+.features {
+  margin-top: 20px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.features li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  display: flex;
   align-items: center;
 }
 
-.image {
-  object-fit: contain;
-  transition: opacity 0.8s ease-in-out;
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
+.features li::before {
+  content: "⟡ ";
+  color: #fff;
+  margin-right: 6px;
 }
 
-.image.active {
-  opacity: 1;
-  position: relative;
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-/* Dots navigation */
-.dots {
-  position: absolute;
-  bottom: 15px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 8px;
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
-.dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background-color: #ccc;
-  cursor: pointer;
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
-.dot.active {
-  background-color: #ff6600;
+.fadeIn {
+  animation: fadeIn 1s ease forwards;
 }
 
-/* ===== Mobile Responsiveness ===== */
-@media (max-width: 768px) {
-  .section {
+.fadeInLeft {
+  animation: fadeInLeft 1s ease forwards;
+}
+
+.fadeInRight {
+  animation: fadeInRight 1s ease forwards;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+  .contentContainer {
     flex-direction: column;
-    padding: 40px 5%;
+    text-align: center;
   }
 
-  .imageBox {
-    width: 100%;
-    height: 350px;
+  .left,
+  .middle,
+  .right {
     max-width: 100%;
-    margin-top: 20px;
   }
 
-  .heading {
-    font-size: 24px;
+  .verticalLine {
+    display: none;
   }
 
-  .textBox p {
-    font-size: 14px;
-  }
-}
-
-@media (max-width: 480px) {
-  .heading {
-    font-size: 20px;
+  .middle {
+    margin-top: 20px; /* adjust image position on smaller devices */
   }
 
-  .textBox p {
-    font-size: 13px;
+  .bottleImage {
+    max-width: 340px;
+    max-height: 440px;
   }
 
-  .imageBox {
-    height: 250px;
+  .readMoreBtn {
+    margin-top: 50px; /* adjust button on smaller devices */
+  }
+
+  .centralHeadingContainer h3 {
+    font-size: 20px; /* responsive heading size */
   }
 }
