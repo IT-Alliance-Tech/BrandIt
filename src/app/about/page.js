@@ -2,7 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import styles from "../../styles/about.module.css";
+  import styles from "../../styles/about.module.css";
 
 // Images
 import AboutImg from "../../../public/herosection.png";
