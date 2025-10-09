@@ -198,18 +198,17 @@
   transition: transform 0.4s ease;
 }
 
-/* Remove pseudo-element borders completely */
 .capsImageWrapper::before,
 .capsImageWrapper::after {
   display: none;
 }
 
 .capsImage {
-  max-width: 500px; /* increased size */
+  max-width: 500px;
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 20px; /* optional rounded corners */
+  border-radius: 20px;
   position: relative;
   z-index: 2;
 }
@@ -261,6 +260,12 @@
   background-color: #fff;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
   transition: all 0.3s ease;
+
+  /* New fixed height */
+  min-height: 160px; /* reduced from 180px */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .capsBox:hover {
@@ -278,8 +283,10 @@
 
 .capsBox p {
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.5;
   color: #333;
+  margin: 0;
+  flex-grow: 1;
 }
 
 /* -------------------- Responsive -------------------- */
@@ -305,7 +312,7 @@
   }
 
   .capsImage {
-    max-width: 400px; /* responsive smaller size for tablets */
+    max-width: 400px;
   }
 
   .capsGrid {
@@ -340,6 +347,6 @@
   }
 
   .capsImage {
-    max-width: 300px; /* responsive smaller size for mobile */
+    max-width: 300px;
   }
 }

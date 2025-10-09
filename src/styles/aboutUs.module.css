@@ -6,48 +6,52 @@
 /* ✅ About Section */
 .aboutSection {
   width: 100%;
-  padding: 4rem 1rem; /* Added more padding for spacing over background */
+  padding: 4rem 1rem; /* Original spacing */
   margin: 0;
-  background-size: cover;       /* Cover entire section */
-  background-position: center;  /* Center the image */
-  background-repeat: no-repeat; /* Prevent repetition */
-  animation: fadeInUp 0.8s ease-in-out;
-  color: white;                 /* Text color for readability */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
   text-align: center;
+  animation: fadeInUp 0.8s ease-in-out;
+  position: relative; /* for potential animations */
 }
 
-/* Remove background from container, just for layout */
+/* Container */
 .container {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 0; /* No padding inside */
+  padding: 0;
 }
 
 /* Title */
 .title {
-  color: #fff; /* White text over image */
+  color: #fff;
   font-size: 2rem;
   font-weight: bold;
   text-transform: uppercase;
   margin: 0.5rem 0 1rem 0;
   letter-spacing: 1px;
-  text-shadow: 2px 2px 6px rgba(0,0,0,0.4); /* Optional: make text readable */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+  animation: fadeInDown 1s ease forwards;
 }
 
 /* Text */
 .text {
   font-size: 1rem;
   line-height: 1.7;
-  color: #fff; /* White text over image */
+  color: #fff;
   margin-bottom: 1rem;
-  text-shadow: 1px 1px 4px rgba(0,0,0,0.4); /* Optional: make text readable */
-  text-align: center; /* Better on image */
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+  text-align: center;
+  animation: fadeInUp 1.2s ease forwards;
 }
 
 /* Highlight */
 .highlight {
-  color: #ffd580; /* Slight yellow/orange highlight for contrast */
+  color: #ffd580;
   font-weight: 600;
+  animation: pulse 2s infinite;
 }
 
 /* Button */
@@ -61,15 +65,17 @@
   cursor: pointer;
   transition: all 0.3s ease-in-out;
   margin-top: 0.5rem;
+  animation: fadeInUp 1.4s ease forwards;
 }
 
 .button:hover {
   background-color: #d15600;
   color: white;
   box-shadow: 0 0 10px rgba(209, 86, 0, 0.3);
+  transform: translateY(-2px);
 }
 
-/* Animation */
+/* Animations */
 @keyframes fadeInUp {
   0% {
     opacity: 0;
@@ -81,17 +87,75 @@
   }
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .title {
-    font-size: 1.5rem;
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
   }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+/* ✅ Responsive Styles */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .aboutSection {
+    padding: 5rem 2rem;
+  }
+  .title {
+    font-size: 2rem;
+  }
+  .text {
+    font-size: 1rem;
+  }
+  .button {
+    padding: 0.7rem 1.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .aboutSection {
+    padding: 4rem 1.5rem;
+  }
+  .title {
+    font-size: 1.75rem;
+  }
   .text {
     font-size: 0.95rem;
   }
-
   .button {
-    padding: 0.5rem 1.2rem;
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .aboutSection {
+    padding: 3rem 1rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  .text {
+    font-size: 0.9rem;
+  }
+  .button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
   }
 }
