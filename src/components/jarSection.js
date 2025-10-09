@@ -3,8 +3,8 @@ import React from "react";
 import Image from "next/image";
 import styles from "../styles/jarSection.module.css";
 
-import mainJarImage from "../../public/herosection.png";
-import backgroundImg from "../../public/background.png";
+import mainJarImage from "../../public/herosection.png"; // 20 Liter Jar image
+import bgImage from "../../public/background.png"; // orange pattern background
 
 const JarSection = () => {
   const points = [
@@ -17,29 +17,40 @@ const JarSection = () => {
   ];
 
   return (
-    <section className={styles.section}>
-      <div className={styles.background}>
-        <Image src={backgroundImg} alt="Background" layout="fill" objectFit="cover" />
-      </div>
+    <section
+      className={styles.jarSection}
+      style={{ backgroundImage: `url(${bgImage.src})` }}
+    >
+      {/* Heading */}
+      <h2 className={styles.heading}>20 Liter Jar</h2>
 
-      <div className={styles.contentWrapper}>
+      <div className={styles.contentContainer}>
+        {/* Image Box */}
+        <div className={styles.imageBox}>
+          <Image
+            src={mainJarImage}
+            alt="20 Liter Jar"
+            className={styles.bottleImage}
+            priority
+          />
+        </div>
+
+        {/* Text Content */}
         <div className={styles.textContent}>
-          <h2 className={styles.fadeIn}>20 Liter Jar</h2>
-          <ul>
+          <ul className={styles.pointsList}>
             {points.map((point, index) => (
-              <li
-                key={index}
-                className={styles.fadeIn}
-                style={{ animationDelay: `${index * 0.3}s` }}
-              >
-                {point}
+              <li key={index} className={styles.pointItem}>
+                <span className={styles.arrow}>➤</span>
+                <span className={styles.pointText}>{point}</span>
               </li>
             ))}
           </ul>
         </div>
-        <div className={styles.imageWrapper}>
-          <Image src={mainJarImage} alt="20 Liter Jar" className={styles.floatingImage} />
-        </div>
+      </div>
+
+      {/* Button */}
+      <div className={styles.buttonContainer}>
+        <button className={styles.readMoreBtn}>READ MORE</button>
       </div>
     </section>
   );

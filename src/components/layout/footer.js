@@ -1,12 +1,21 @@
 "use client";
+
 import React from "react";
 import { FaPhoneAlt, FaEnvelope, FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Link from "next/link";
 import Image from "next/image";
-import Logo from "../../../public/herosection.png";
+import Logo from "../../../public/logo.png";
 import styles from "../../styles/Footer.module.css";
 
 const Footer = () => {
+  const footerLinks = [
+    { name: "Home", href: "/" },
+    { name: "About Us", href: "/about" },
+    { name: "Products", href: "/products" },
+    { name: "Why Choose Us", href: "/whyChooseUs" },
+    { name: "Contact", href: "/contact" },
+  ];
+
   return (
     <footer className={styles.footer}>
       <div className={styles.footerContainer}>
@@ -20,11 +29,11 @@ const Footer = () => {
         <div className={styles.footerLinks}>
           <h3>Quick Links</h3>
           <ul>
-            <li><Link href="/">Home</Link></li>
-            <li><Link href="/about">About Us</Link></li>
-            <li><Link href="/products">Products</Link></li>
-            <li><Link href="/why-choose-us">Why Choose Us</Link></li>
-            <li><Link href="/contact">Contact Us</Link></li>
+            {footerLinks.map((link, index) => (
+              <li key={index}>
+                <Link href={link.href}>{link.name}</Link>
+              </li>
+            ))}
           </ul>
         </div>
 

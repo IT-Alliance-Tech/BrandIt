@@ -3,28 +3,30 @@
 import Image from "next/image";
 import Link from "next/link";
 import styles from "../../styles/navbar.module.css";
-import logo from "../../../public/heroSection.png"; // replace with your actual image
+import logo from "../../../public/logo.png";
 
 export default function Navbar() {
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "About us", href: "/about" },
+    { name: "About Us", href: "/about" },
     { name: "Products", href: "/products" },
-    { name: "Why choose us", href: "/why-choose-us" },
+    { name: "Why Choose Us", href: "/whyChooseUs" },
     { name: "Contact", href: "/contact" },
   ];
 
   return (
     <nav className={styles.navbar}>
       <div className={styles.logoContainer}>
-        <Image
-          src={logo}
-          alt="BrandIt Logo"
-          width={130}
-          height={60}
-          className={styles.logo}
-          priority
-        />
+        <Link href="/">
+          <Image
+            src={logo}
+            alt="BrandIt Logo"
+            width={220}       // Increased width
+            height={100}       // Increased height
+            className={styles.logo}
+            priority
+          />
+        </Link>
       </div>
       <ul className={styles.navLinks}>
         {navLinks.map((link, index) => (

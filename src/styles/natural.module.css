@@ -69,10 +69,39 @@
   }
 }
 
-/* Responsive */
+/* ✅ Responsive Styles */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .featuresContainer {
+    gap: 2rem;
+  }
+
+  .featureCard {
+    width: 160px; /* slightly smaller for tablet */
+  }
+
+  .icon {
+    width: 100px;
+    height: 100px;
+  }
+
+  .title {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .featureTitle {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile */
 @media (max-width: 768px) {
   .featuresContainer {
-    gap: 1.8rem;
+    flex-direction: column; /* stack cards vertically */
+    gap: 2rem;
+    align-items: center;
   }
 
   .featureCard {
@@ -80,12 +109,41 @@
   }
 
   .icon {
-    width: 90px; /* responsive icon */
+    width: 90px;
     height: 90px;
   }
 
   .title {
     font-size: 1.6rem;
     margin-bottom: 2rem;
+  }
+
+  .featureTitle {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .featuresContainer {
+    gap: 1.5rem;
+  }
+
+  .featureCard {
+    width: 120px; /* small mobile width */
+  }
+
+  .icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .featureTitle {
+    font-size: 0.9rem;
   }
 }
