@@ -8,7 +8,7 @@ import { motion } from "framer-motion";
 import styles from "../../styles/product.module.css";
 
 // === Backgrounds ===
-import whiteBg from "../../../public/Whitebackground.png";
+import whiteBg from "../../../public/whitebackground.png";
 import orangeBg from "../../../public/background.png";
 
 // === Bottle Images ===

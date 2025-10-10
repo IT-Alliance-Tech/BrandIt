@@ -2,7 +2,7 @@ import React from "react";
 import styles from "../styles/natural.module.css";
 
 // Import images
-import bgImage from "../../public/Whitebackground.png";
+import bgImage from "../../public/whitebackground.png";
 import ecoIcon from "../../public/eco.png";
 import waterIcon from "../../public/water.png";
 import healthIcon from "../../public/healthbenefits.png";

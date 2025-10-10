@@ -20,7 +20,7 @@ const clients = [
   { src: nano, alt: "Bubble Time" },
 ];
 
-const ClientsSection = () => {
+const ClientSection = () => {
   return (
     <section
       className={styles.section}
@@ -46,4 +46,4 @@ const ClientsSection = () => {
   );
 };
 
-export default ClientsSection;
+export default ClientSection;
