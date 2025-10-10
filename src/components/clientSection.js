@@ -5,27 +5,19 @@ import Image from "next/image";
 import styles from "../styles/clientSection.module.css";
 
 // Import your logos
-import nano from "../../public/heroSection.png";
-import greenview from "../../public/heroSection.png";
-import kasipu from "../../public/heroSection.png";
-import padkashala from "../../public/heroSection.png";
-import nagas from "../../public/heroSection.png";
-import bhishmas from "../../public/heroSection.png";
-import magari from "../../public/heroSection.png";
-import bubble from "../../public/heroSection.png";
-
+import nano from "../../public/herosection.png";
 // Import your background image
 import background from "../../public/background.png"; // replace with your image
 
 const clients = [
   { src: nano, alt: "Nano Hospitals" },
-  { src: greenview, alt: "Greenview Partnering Wellness" },
-  { src: kasipu, alt: "Kasipu" },
-  { src: padkashala, alt: "Padkashala" },
-  { src: nagas, alt: "Naga's" },
-  { src: bhishmas, alt: "Bhishmas Restaurant" },
-  { src: magari, alt: "Magari Furniture" },
-  { src: bubble, alt: "Bubble Time" },
+  { src: nano, alt: "Greenview Partnering Wellness" },
+  { src: nano, alt: "Kasipu" },
+  { src: nano, alt: "Padkashala" },
+  { src: nano, alt: "Naga's" },
+  { src: nano, alt: "Bhishmas Restaurant" },
+  { src: nano, alt: "Magari Furniture" },
+  { src: nano, alt: "Bubble Time" },
 ];
 
 const ClientsSection = () => {
