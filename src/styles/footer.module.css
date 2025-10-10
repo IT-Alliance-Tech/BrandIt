@@ -1,0 +1,208 @@
+.footer {
+  background: #fff;
+  color: #333;
+  padding: 40px 20px 20px;
+  font-family: "Poppins", sans-serif;
+  border-top: 1px solid #ddd;
+  position: relative;
+  overflow: hidden;
+  animation: fadeInFooter 1s ease forwards; /* Fade-in on load */
+}
+
+/* Fade-in animation */
+@keyframes fadeInFooter {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Container layout */
+.footerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Logo section */
+.footerLogo {
+  flex: 1;
+  min-width: 220px;
+  animation: slideInLeft 1s ease forwards;
+}
+.footerLogo img {
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.footerLogo img:hover {
+  transform: scale(1.1) rotate(-2deg);
+  filter: brightness(1.2);
+}
+.tagline {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  animation: fadeInText 1.2s ease forwards;
+}
+
+/* Quick Links */
+.footerLinks {
+  flex: 1;
+  min-width: 180px;
+  animation: slideInUp 1s ease forwards;
+}
+.footerLinks h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  position: relative;
+}
+.footerLinks h3::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #ff4d4d;
+  display: block;
+  margin-top: 5px;
+  transition: width 0.3s ease;
+}
+.footerLinks h3:hover::after {
+  width: 60px;
+}
+.footerLinks ul {
+  list-style: none;
+  padding: 0;
+}
+.footerLinks ul li {
+  margin: 8px 0;
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fadeSlideIn 0.5s forwards;
+}
+.footerLinks ul li:nth-child(1) { animation-delay: 0.2s; }
+.footerLinks ul li:nth-child(2) { animation-delay: 0.4s; }
+.footerLinks ul li:nth-child(3) { animation-delay: 0.6s; }
+.footerLinks ul li:nth-child(4) { animation-delay: 0.8s; }
+.footerLinks ul li a {
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.footerLinks ul li a:hover {
+  color: #fff;
+  background: #ff4d4d;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transform: scale(1.05) rotate(2deg);
+}
+
+/* Contact */
+.footerContact {
+  flex: 1;
+  min-width: 200px;
+  animation: slideInRight 1s ease forwards;
+}
+.footerContact h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  position: relative;
+}
+.footerContact h3::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #ff4d4d;
+  display: block;
+  margin-top: 5px;
+  transition: width 0.3s ease;
+}
+.footerContact h3:hover::after {
+  width: 60px;
+}
+.footerContact p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.footerContact p:hover {
+  transform: translateX(5px);
+  opacity: 0.9;
+}
+.socialIcons {
+  margin-top: 15px;
+  display: flex;
+}
+.socialIcons a {
+  color: #333;
+  margin-right: 12px;
+  font-size: 1.3rem;
+  transition: transform 0.3s, color 0.3s, rotate 0.3s;
+}
+.socialIcons a:hover {
+  transform: scale(1.3) rotate(-10deg);
+  color: #ff4d4d;
+}
+
+/* Footer Bottom */
+.footerBottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  animation: fadeInText 1.5s ease forwards;
+}
+
+/* Animations */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInText {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footerContainer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footerLogo, .footerLinks, .footerContact {
+    text-align: center;
+  }
+  .footerContact p {
+    justify-content: center;
+  }
+  .socialIcons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 30px 15px 15px;
+  }
+  .footerLinks h3, .footerContact h3 {
+    font-size: 1rem;
+  }
+  .footerLinks ul li {
+    margin: 6px 0;
+  }
+  .socialIcons a {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,276 @@
+.contactPage {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* ===== Banner Section ===== */
+.bannerSection {
+  background-color: #f45b0f;
+  text-align: center;
+  padding: 80px 0;
+  color: white;
+  animation: fadeInDown 1.2s ease;
+}
+
+.bannerSection h1 {
+  font-size: 32px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== Contact Info Section ===== */
+.infoSection {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 60px 8%;
+  background-color: #fff;
+}
+
+.infoCard {
+  flex: 1;
+  min-width: 250px;
+  max-width: 330px;
+  border: 1.5px solid #f45b0f;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.infoCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 30px;
+  color: #f45b0f;
+  margin-bottom: 12px;
+  animation: pulse 2s infinite;
+}
+
+.infoCard h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.infoCard p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ===== Redesigned Contact Form Section ===== */
+.formSection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 90px 8%;
+  background: linear-gradient(135deg, #fff5ef, #ffe4d1);
+  position: relative;
+  overflow: hidden;
+}
+
+.imageContainer {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  animation: fadeInLeft 1.2s ease forwards;
+}
+
+.image:hover {
+  transform: scale(1.04);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.formContainer {
+  flex: 1;
+  min-width: 350px;
+  background: linear-gradient(145deg, #fff, #fff4ee);
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(244, 91, 15, 0.15);
+  animation: fadeInRight 1.2s ease forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formContainer:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(244, 91, 15, 0.25);
+}
+
+.formContainer h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+  text-align: center;
+}
+
+.formContainer p {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.formContainer form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formContainer input,
+.formContainer textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(244, 91, 15, 0.1);
+}
+
+.formContainer input:focus,
+.formContainer textarea:focus {
+  border-color: #f45b0f;
+  box-shadow: 0 0 8px rgba(244, 91, 15, 0.25);
+  transform: scale(1.01);
+}
+
+.formContainer textarea {
+  resize: none;
+  height: 120px;
+}
+
+.submitBtn {
+  background: linear-gradient(90deg, #f45b0f, #ff914d);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 130px;
+  align-self: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(244, 91, 15, 0.3);
+}
+
+.submitBtn:hover {
+  background: linear-gradient(90deg, #e0500b, #ff7f24);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(244, 91, 15, 0.35);
+}
+
+/* Left Info Section inside Get In Touch */
+.subTitle {
+  font-size: 14px;
+  color: #f45b0f;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: 3px;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  font-weight: 700;
+  color: #222;
+}
+
+.infoBox {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 20px;
+  margin-left: 30px;
+}
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.iconWrapper {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f45b0f;
+}
+
+.infoHeading {
+  font-size: 16px;
+  font-weight: 600;
+  color: #f45b0f;
+  margin-bottom: 5px;
+}
+
+.infoItem p {
+  margin: 0;
+  line-height: 1.6;
+  color: #333;
+  font-size: 15px;
+}
+
+/* ===== Animations ===== */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .formSection {
+    flex-direction: column;
+    text-align: center;
+    padding: 70px 6%;
+  }
+
+  .image {
+    max-width: 360px;
+  }
+
+  .formContainer {
+    padding: 30px 25px;
+  }
+}

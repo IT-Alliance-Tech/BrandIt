@@ -1,0 +1,428 @@
+/* ================== MAIN STYLING ================== */
+.main {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ================== TOP BANNER ================== */
+.topBanner {
+  width: 100%;
+  background-color: #ff6a00;
+  padding: 100px 10%;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.topBanner h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ================== SECTION STYLING ================== */
+.productSection {
+  position: relative;
+  width: 100%;
+  padding: 80px 10%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.backgroundOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  border-radius: 0;
+}
+
+.whiteBackground .backgroundOverlay {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.orangeBackground .backgroundOverlay {
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+.whiteBackground,
+.orangeBackground {
+  position: relative;
+  z-index: 1;
+}
+
+/* ================== SECTION TITLES ================== */
+.mainTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+}
+
+/* ================== SECTION 1: GLASS BOTTLES ================== */
+.whiteContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.bottleGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  flex: 1;
+}
+
+.bottleCard {
+  text-align: center;
+  padding: 20px;
+  border-radius: 20px;
+  transition: transform 0.4s;
+}
+
+.bottleCard:hover {
+  transform: translateY(-10px);
+}
+
+.bottleCard h3 {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.bottleImage {
+  width: 100%;
+  height: auto;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.textBlock {
+  flex: 1;
+  min-width: 300px;
+}
+
+.textBlock h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.textBlock p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* ================== SECTION 2: QR BOTTLES LEFT-ALIGNED ================== */
+.qrTextLeftUpdated {
+  max-width: 800px;
+  text-align: left;
+  margin-bottom: 50px;
+  color: #fff;
+}
+
+.qrTextLeftUpdated h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.qrTextLeftUpdated ul {
+  list-style: disc inside;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.qrTextLeftUpdated ul li {
+  margin-bottom: 10px;
+}
+
+.qrTextLeftUpdated p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* QR Grid Updated */
+.qrGridUpdatedFinal {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+.centerFourth {
+  grid-column: 2 / 3;
+}
+
+.qrCard {
+  text-align: center;
+  padding: 20px;
+  border-radius: 20px;
+  transition: transform 0.4s;
+}
+
+.qrCard:hover {
+  transform: translateY(-10px);
+}
+
+.qrCard h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.qrImageUpdated {
+  width: 100%;
+  height: auto;
+  max-width: 220px;
+  max-height: 270px;
+  margin: 0 auto;
+}
+
+/* ================== CUSTOMIZED WATER BOTTLE SECTION ================== */
+.customBottleSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 40px;
+}
+
+.customBottleCard {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.customBottleCard img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto 15px;
+  border-radius: 15px;
+}
+
+.customBottleCard h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.customBottleCard p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ================== 20L JAR SECTION ================== */
+.jarSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px; /* reduced gap */
+  flex-wrap: wrap;
+  margin-top: 20px; /* reduced top margin */
+  padding: 10px 20px; /* reduced padding */
+  opacity: 0;
+  transform: translateY(30px); /* slightly reduced translate for animation */
+  animation: fadeInUp 1s forwards;
+}
+
+.jarImageContainer {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+  animation: fadeIn 1.2s ease forwards;
+  margin-bottom: 0;
+}
+
+.jarImage {
+  max-width: 350px; /* slightly reduced to reduce height */
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.jarImage:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.jarContent {
+  flex: 1;
+  min-width: 250px;
+  animation: fadeIn 1.5s ease forwards;
+  margin-top: 10px; /* reduced top margin */
+}
+
+.jarContent p {
+  font-weight: 600;
+  margin-bottom: 10px; /* reduced margin */
+}
+
+.jarContent ul {
+  list-style: disc inside;
+  line-height: 1.5; /* slightly reduced line-height */
+}
+
+.jarContent ul li {
+  margin-bottom: 8px; /* slightly reduced */
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* ================== RESPONSIVE STYLING ================== */
+
+/* Large tablets and small laptops */
+@media screen and (max-width: 1024px) {
+  .whiteContent {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .bottleGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .qrGridUpdatedFinal {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .customBottleSection {
+    justify-content: center;
+  }
+
+  .jarSection {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .jarImage {
+    max-width: 320px;
+  }
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+  .bottleGrid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .whiteContent {
+    align-items: center;
+  }
+
+  .qrGridUpdatedFinal {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .customBottleCard img {
+    max-width: 250px;
+  }
+
+  .jarImage {
+    max-width: 280px;
+  }
+
+  .jarContent {
+    text-align: center;
+    margin-top: 5px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+  .productSection {
+    padding: 60px 5%;
+  }
+
+  .mainTitle {
+    font-size: 1.6rem;
+  }
+
+  .bottleCard,
+  .qrCard,
+  .customBottleCard {
+    padding: 15px;
+  }
+
+  .qrImageUpdated {
+    max-width: 150px;
+  }
+
+  .topBanner h1 {
+    font-size: 2rem;
+  }
+
+  /* CUSTOMIZED WATER BOTTLE IMAGE FIX */
+  .customBottleCard img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+  }
+
+  /* 20L JAR MOBILE SPACING FIX */
+  .jarSection {
+    gap: 10px;
+    margin-top: 15px;
+    padding: 5px 10px;
+  }
+
+  .jarContent {
+    margin-top: 5px;
+    text-align: center;
+  }
+
+  .jarImage {
+    max-width: 250px;
+  }
+}
+
+/* Extra extra small devices */
+@media screen and (max-width: 360px) {
+  .jarImage {
+    max-width: 220px;
+  }
+
+  .jarContent p {
+    font-size: 0.9rem;
+  }
+
+  .jarContent ul li {
+    font-size: 0.85rem;
+  }
+
+  .customBottleCard img {
+    max-width: 180px;
+  }
+}

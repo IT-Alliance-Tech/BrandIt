@@ -1,0 +1,149 @@
+.featuresSection {
+  width: 100%;
+  padding: 5rem 1rem; /* increased padding for better fit */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.2rem; /* slightly bigger title */
+  font-weight: 700;
+  margin-bottom: 3.5rem;
+  color: #000;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideUp 0.8s forwards;
+}
+
+.featuresContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem; /* slightly more gap to balance bigger images */
+}
+
+.featureCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px; /* increased width */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideUp 0.8s forwards;
+  animation-delay: 0.2s;
+}
+
+.featureCard:nth-child(1) { animation-delay: 0.2s; }
+.featureCard:nth-child(2) { animation-delay: 0.4s; }
+.featureCard:nth-child(3) { animation-delay: 0.6s; }
+.featureCard:nth-child(4) { animation-delay: 0.8s; }
+.featureCard:nth-child(5) { animation-delay: 1s; }
+.featureCard:nth-child(6) { animation-delay: 1.2s; }
+
+.icon {
+  width: 120px; /* increased size */
+  height: 120px; /* increased size */
+  object-fit: contain;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.featureTitle {
+  font-size: 1.1rem; /* slightly bigger text */
+  font-weight: 600;
+  color: #000;
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ✅ Responsive Styles */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .featuresContainer {
+    gap: 2rem;
+  }
+
+  .featureCard {
+    width: 160px; /* slightly smaller for tablet */
+  }
+
+  .icon {
+    width: 100px;
+    height: 100px;
+  }
+
+  .title {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .featureTitle {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .featuresContainer {
+    flex-direction: column; /* stack cards vertically */
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .featureCard {
+    width: 140px; /* responsive width */
+  }
+
+  .icon {
+    width: 90px;
+    height: 90px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .featureTitle {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .featuresContainer {
+    gap: 1.5rem;
+  }
+
+  .featureCard {
+    width: 120px; /* small mobile width */
+  }
+
+  .icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .featureTitle {
+    font-size: 0.9rem;
+  }
+}

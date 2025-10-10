@@ -1,0 +1,133 @@
+.jarSection {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Poppins", sans-serif;
+  padding: 80px 8%;
+  text-align: center; /* heading + button center */
+}
+
+/* Heading */
+.heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000; /* Black */
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contentContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+
+
+.bottleImage {
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+
+.bottleImage:hover {
+  transform: scale(1.05);
+}
+
+/* Text Content */
+.textContent {
+  flex: 1;
+  min-width: 300px;
+  color: #000;
+}
+
+.pointsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pointItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* ✅ Arrow color changed to white */
+.arrow {
+  color: #fff;
+  font-size: 18px;
+}
+
+.pointText {
+  color: #000;
+}
+
+/* Button */
+.buttonContainer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.readMoreBtn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.readMoreBtn:hover {
+  background: #ff7a00;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contentContainer {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  .imageBox {
+    margin-bottom: 20px;
+  }
+  .bottleImage {
+    max-width: 360px;
+  }
+  .heading {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 600px) {
+  .jarSection {
+    padding: 60px 5%;
+  }
+  .heading {
+    font-size: 22px;
+  }
+  .pointItem {
+    font-size: 14px;
+  }
+  .readMoreBtn {
+    font-size: 14px;
+    padding: 10px 28px;
+  }
+}

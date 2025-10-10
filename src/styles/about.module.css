@@ -1,0 +1,304 @@
+.aboutPage {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* Banner */
+.banner {
+  background: radial-gradient(circle at top right, #ff7e3e, #f15a24);
+  color: #fff;
+  text-align: center;
+  padding: 90px 20px;
+  position: relative;
+}
+.banner::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: #fff;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+}
+.banner h1 {
+  font-size: 3rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.banner p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  opacity: 0.95;
+}
+
+/* Who We Are */
+.sectionAlt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 8%;
+  flex-wrap: wrap;
+  position: relative;
+  background: #fff; /* pure white base */
+  z-index: 1;
+}
+.sectionAlt::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: inherit;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1; /* slightly darker for visibility */
+  z-index: -1;
+}
+.textContainer {
+  flex: 1;
+  min-width: 280px;
+  padding-right: 30px;
+}
+.textContainer h2 {
+  font-size: 2.1rem;
+  color: #f15a24;
+  margin-bottom: 15px;
+  position: relative;
+  text-align: center; /* center the heading */
+}
+.textContainer h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #f15a24;
+  display: block;
+  margin: 10px auto 0 auto; /* centered underline */
+  border-radius: 2px;
+}
+.textContainer p {
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.7;
+  text-align: justify;
+}
+.imageContainer {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.imageRounded {
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+.imageRounded:hover {
+  transform: scale(1.03);
+}
+
+/* Highlight Section */
+.highlightSection {
+  background: linear-gradient(135deg, #f15a24, #ff9b55);
+  color: #fff;
+  text-align: center;
+  padding: 80px 8%;
+  border-radius: 60px 60px 0 0;
+  box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.1);
+}
+.highlightSection h2 {
+  font-size: 2.3rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+.highlightSection h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #fff;
+  display: block;
+  margin: 8px auto;
+  border-radius: 2px;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Card Design */
+.card {
+  flex: 1;
+  min-width: 260px;
+  max-width: 330px;
+  background: #ffffff;
+  color: #333;
+  padding: 35px 25px;
+  border-radius: 22px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+  text-align: center;
+  border: none;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+.iconCircle {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #f15a24;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.9rem;
+  margin: 0 auto 15px auto;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #f15a24;
+}
+.card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Commitment Section */
+.commitment {
+  padding: 60px 4%;
+  text-align: center;
+  position: relative;
+  background: #fff;
+  z-index: 1;
+}
+.commitment::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: inherit;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1; /* slightly darker for visibility */
+  z-index: -1;
+}
+.commitment h2 {
+  font-size: 2.1rem;
+  color: #f15a24;
+  margin-bottom: 18px;
+  text-align: center;
+}
+.commitment h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #f15a24;
+  display: block;
+  margin: 10px auto 0 auto;
+  border-radius: 2px;
+}
+.commitment p {
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto 35px auto;
+  opacity: 0.9;
+  line-height: 1.7;
+}
+.commitmentImage {
+  display: flex;
+  justify-content: center;
+}
+.imageRoundedLarge {
+  width: 85%;
+  max-width: 600px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.5s ease;
+}
+.imageRoundedLarge:hover {
+  transform: scale(1.04);
+}
+
+/* Responsive: Tablet & Mobile */
+@media (max-width: 1200px) {
+  .textContainer, .imageContainer {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 992px) {
+  .sectionAlt {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  .imageContainer {
+    margin-top: 25px;
+  }
+  .highlightSection {
+    border-radius: 40px 40px 0 0;
+    padding: 60px 20px;
+  }
+  .cardContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+  .commitment {
+    padding: 50px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner h1 {
+    font-size: 2.5rem;
+  }
+  .banner p {
+    font-size: 1rem;
+  }
+  .textContainer h2 {
+    font-size: 1.9rem;
+  }
+  .highlightSection h2 {
+    font-size: 2rem;
+  }
+  .card h3 {
+    font-size: 1.3rem;
+  }
+  .card p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner h1 {
+    font-size: 2rem;
+  }
+  .banner p {
+    font-size: 0.95rem;
+  }
+  .textContainer h2 {
+    font-size: 1.7rem;
+  }
+  .textContainer p {
+    font-size: 0.95rem;
+  }
+  .highlightSection h2 {
+    font-size: 1.8rem;
+  }
+  .card h3 {
+    font-size: 1.2rem;
+  }
+  .card p {
+    font-size: 0.85rem;
+  }
+}

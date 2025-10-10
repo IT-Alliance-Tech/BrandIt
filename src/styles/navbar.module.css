@@ -1,0 +1,129 @@
+/* Navbar Container */
+.navbar {
+  width: 100%;
+  padding: 15px 60px; /* Increased padding for desktop */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo Container */
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.logoContainer .logo {
+  width: auto;        /* auto width */
+  height: 70px;       /* larger height for desktop */
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logoContainer .logo:hover {
+  transform: scale(1.05);
+}
+
+/* Navigation Links */
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.separator {
+  margin: 0 8px;
+  color: #ccc;
+  font-weight: 300;
+}
+
+/* Links & Underline Animation */
+.navLink {
+  position: relative;
+  text-decoration: none;
+  color: #222;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  padding-bottom: 3px;
+}
+
+.navLink .underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ff6600;
+  transition: width 0.3s ease;
+}
+
+.navLink:hover {
+  color: #ff6600;
+}
+
+.navLink:hover .underline {
+  width: 100%;
+}
+
+/* Slight hover lift for nav items */
+.navItem:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+/* Responsive Styling */
+@media (max-width: 1024px) {
+  .logoContainer .logo {
+    height: 60px; /* slightly smaller for tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 12px 20px;
+  }
+
+  .logoContainer .logo {
+    height: 55px; /* smaller for mobile */
+  }
+
+  .navLinks {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .separator {
+    display: none;
+  }
+
+  .navLink {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logoContainer .logo {
+    height: 50px; /* smallest height for very small screens */
+  }
+
+  .navLink {
+    font-size: 14px;
+  }
+}
