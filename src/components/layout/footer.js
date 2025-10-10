@@ -18,7 +18,6 @@ const Footer = () => {
 
   return (
     <footer className={styles.footer}>
-      {/* footer */}
       <div className={styles.footerContainer}>
         {/* Logo */}
         <div className={styles.footerLogo}>
@@ -41,8 +40,16 @@ const Footer = () => {
         {/* Contact */}
         <div className={styles.footerContact}>
           <h3>Contact</h3>
-          <p><FaPhoneAlt /> +91 99010 13655</p>
-          <p><FaEnvelope /> branditprakruthiminerals@gmail.com</p>
+          <p>
+            <a href="tel:+919901013655" style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <FaPhoneAlt /> +91 99010 13655
+            </a>
+          </p>
+          <p>
+            <a href="mailto:branditprakruthiminerals@gmail.com" style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <FaEnvelope /> branditprakruthiminerals@gmail.com
+            </a>
+          </p>
           <div className={styles.socialIcons}>
             <a href="#"><FaFacebook /></a>
             <a href="#"><FaInstagram /></a>

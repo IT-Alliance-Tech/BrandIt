@@ -2,6 +2,7 @@
 import React from "react";
 import styles from "../styles/heroSection.module.css";
 import Image from "next/image";
+import Link from "next/link"; 
 import heroBg from "../../public/herosection.png";
 
 export default function HeroSection() {
@@ -22,7 +23,11 @@ export default function HeroSection() {
         <h1>PRAKRUTHI MINERALS</h1>
         <h3>A unit of Yashas Groups</h3>
         <p>Manufacturer of Premium Quality Mineral Water in Customized Glass Bottles</p>
-        <button className={styles.cta}>EXPLORE PRODUCTS</button>
+        
+    
+        <Link href="/products">
+          <button className={styles.cta}>EXPLORE PRODUCTS</button>
+        </Link>
       </div>
     </section>
   );

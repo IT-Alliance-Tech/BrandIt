@@ -2,7 +2,7 @@ import Head from "next/head";
 import Link from "next/link";
 import styles from "../styles/aboutUs.module.css"; // CSS module
 
-// Import the background image
+
 import bgImage from "../../public/background.png"; // ⬅️ Put your orange image here
 
 export default function AboutUs() {
@@ -14,7 +14,7 @@ export default function AboutUs() {
       </Head>
 
       <main className={styles.main}>
-        {/* ✅ About Section */}
+        
         <section
           className={styles.aboutSection}
           style={{ backgroundImage: `url(${bgImage.src})` }}
@@ -35,7 +35,9 @@ export default function AboutUs() {
               standards. Additionally, our secure, temperature–controlled transportation
               ensures on–time delivery, preserving freshness from our facility to your hands.
             </p>
-            <Link href="#">
+
+            
+            <Link href="/about">
               <button className={styles.button}>Know More</button>
             </Link>
           </div>

@@ -16,18 +16,21 @@ export default function Navbar() {
 
   return (
     <nav className={styles.navbar}>
+      {/* Logo Section */}
       <div className={styles.logoContainer}>
         <Link href="/">
           <Image
             src={logo}
             alt="BrandIt Logo"
-            width={220}       // Increased width
-            height={100}       // Increased height
+            width={250}   // Increased width
+            height={110}  // Increased height
             className={styles.logo}
             priority
           />
         </Link>
       </div>
+
+      {/* Navigation Links */}
       <ul className={styles.navLinks}>
         {navLinks.map((link, index) => (
           <li key={index} className={styles.navItem}>

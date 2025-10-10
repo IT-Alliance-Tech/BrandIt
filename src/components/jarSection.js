@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link"; 
 import styles from "../styles/jarSection.module.css";
 
 import mainJarImage from "../../public/herosection.png"; // 20 Liter Jar image
@@ -48,9 +49,11 @@ const JarSection = () => {
         </div>
       </div>
 
-      {/* Button */}
+     
       <div className={styles.buttonContainer}>
-        <button className={styles.readMoreBtn}>READ MORE</button>
+        <Link href="/products#jar20L">
+          <button className={styles.readMoreBtn}>KNOW MORE</button>
+        </Link>
       </div>
     </section>
   );

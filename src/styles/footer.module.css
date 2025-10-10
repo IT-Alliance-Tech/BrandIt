@@ -6,7 +6,7 @@
   border-top: 1px solid #ddd;
   position: relative;
   overflow: hidden;
-  animation: fadeInFooter 1s ease forwards; /* Fade-in on load */
+  animation: fadeInFooter 1s ease forwards;
 }
 
 /* Fade-in animation */
@@ -21,7 +21,7 @@
   justify-content: space-between;
   align-items: flex-start;
   gap: 40px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap; /* always single row except mobile */
 }
 
 /* Logo section */
@@ -30,15 +30,20 @@
   min-width: 220px;
   animation: slideInLeft 1s ease forwards;
 }
+
 .footerLogo img {
   transition: transform 0.3s ease, filter 0.3s ease;
+  max-height: 120px; 
+  width: auto;
 }
+
 .footerLogo img:hover {
   transform: scale(1.1) rotate(-2deg);
   filter: brightness(1.2);
 }
+
 .tagline {
-  margin-top: 10px;
+  margin-top: 6px;
   font-size: 0.9rem;
   opacity: 0.8;
   animation: fadeInText 1.2s ease forwards;
@@ -50,11 +55,13 @@
   min-width: 180px;
   animation: slideInUp 1s ease forwards;
 }
+
 .footerLinks h3 {
   font-size: 1.2rem;
   margin-bottom: 15px;
   position: relative;
 }
+
 .footerLinks h3::after {
   content: "";
   width: 40px;
@@ -64,31 +71,38 @@
   margin-top: 5px;
   transition: width 0.3s ease;
 }
+
 .footerLinks h3:hover::after {
   width: 60px;
 }
+
 .footerLinks ul {
   list-style: none;
   padding: 0;
 }
+
 .footerLinks ul li {
   margin: 8px 0;
   opacity: 0;
   transform: translateX(-20px);
   animation: fadeSlideIn 0.5s forwards;
 }
+
 .footerLinks ul li:nth-child(1) { animation-delay: 0.2s; }
 .footerLinks ul li:nth-child(2) { animation-delay: 0.4s; }
 .footerLinks ul li:nth-child(3) { animation-delay: 0.6s; }
 .footerLinks ul li:nth-child(4) { animation-delay: 0.8s; }
+
 .footerLinks ul li a {
   color: #333;
   text-decoration: none;
   transition: all 0.3s;
 }
+
+/* Changed hover color to orange */
 .footerLinks ul li a:hover {
   color: #fff;
-  background: #ff4d4d;
+  background: #ff8c00; /* orange */
   padding: 4px 8px;
   border-radius: 6px;
   transform: scale(1.05) rotate(2deg);
@@ -100,11 +114,13 @@
   min-width: 200px;
   animation: slideInRight 1s ease forwards;
 }
+
 .footerContact h3 {
   font-size: 1.2rem;
   margin-bottom: 15px;
   position: relative;
 }
+
 .footerContact h3::after {
   content: "";
   width: 40px;
@@ -114,9 +130,11 @@
   margin-top: 5px;
   transition: width 0.3s ease;
 }
+
 .footerContact h3:hover::after {
   width: 60px;
 }
+
 .footerContact p {
   display: flex;
   align-items: center;
@@ -124,20 +142,24 @@
   margin: 8px 0;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
+
 .footerContact p:hover {
   transform: translateX(5px);
   opacity: 0.9;
 }
+
 .socialIcons {
   margin-top: 15px;
   display: flex;
 }
+
 .socialIcons a {
   color: #333;
   margin-right: 12px;
   font-size: 1.3rem;
   transition: transform 0.3s, color 0.3s, rotate 0.3s;
 }
+
 .socialIcons a:hover {
   transform: scale(1.3) rotate(-10deg);
   color: #ff4d4d;
@@ -153,56 +175,95 @@
 }
 
 /* Animations */
-@keyframes slideInLeft {
-  from { opacity: 0; transform: translateX(-30px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-@keyframes slideInRight {
-  from { opacity: 0; transform: translateX(30px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-@keyframes slideInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes fadeInText {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-@keyframes fadeSlideIn {
-  from { opacity: 0; transform: translateX(-20px); }
-  to { opacity: 1; transform: translateX(0); }
+@keyframes slideInLeft { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes slideInRight { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes slideInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeInText { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeSlideIn { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: translateX(0); } }
+
+/* ================== RESPONSIVE ================== */
+
+/* Keep everything in a single row down to 850px */
+@media (max-width: 992px) {
+  .footerContainer {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  /* Remove heading underline in responsive */
+  .footerLinks h3::after,
+  .footerContact h3::after {
+    display: none;
+  }
+
+  /* Adjust widths for single row */
+  .footerLogo,
+  .footerLinks,
+  .footerContact {
+    flex: 1 1 30%;
+    min-width: auto;
+    text-align: left;
+  }
+
+  .footerContact p {
+    justify-content: flex-start;
+  }
+
+  .socialIcons {
+    justify-content: flex-start;
+  }
 }
 
-/* Responsive */
-@media (max-width: 992px) {
+/* Stack on mobile <768px and reduce left/right spacing */
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 10px 15px; /* reduced left/right space */
+  }
+
   .footerContainer {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    gap: 20px;
   }
-  .footerLogo, .footerLinks, .footerContact {
+
+  .footerLogo,
+  .footerLinks,
+  .footerContact {
+    flex: 1 1 100%;
     text-align: center;
   }
+
   .footerContact p {
     justify-content: center;
   }
+
   .socialIcons {
     justify-content: center;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 480px) {
   .footer {
-    padding: 30px 15px 15px;
+    padding: 25px 10px 10px;
   }
-  .footerLinks h3, .footerContact h3 {
-    font-size: 1rem;
+
+  .footerLinks h3,
+  .footerContact h3 {
+    font-size: 0.95rem;
   }
+
   .footerLinks ul li {
-    margin: 6px 0;
+    margin: 5px 0;
   }
+
   .socialIcons a {
-    font-size: 1.1rem;
+    font-size: 1rem;
+    margin-right: 8px;
+  }
+
+  .footerLogo img {
+    max-height: 100px;
   }
 }

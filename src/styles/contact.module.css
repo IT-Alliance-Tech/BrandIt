@@ -186,7 +186,23 @@
   box-shadow: 0 6px 14px rgba(244, 91, 15, 0.35);
 }
 
-/* Left Info Section inside Get In Touch */
+/* ===== Status Message ===== */
+.statusMessage {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #4caf50; /* green for success */
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.statusMessage:empty {
+  display: none;
+}
+
+/* ===== Left Info Section inside Get In Touch ===== */
 .subTitle {
   font-size: 14px;
   color: #f45b0f;
