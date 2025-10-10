@@ -5,7 +5,7 @@ import styles from "../styles/customized.module.css";
 
 // Import images
 import bottleImage from "../../public/herosection.png"; 
-import bgImage from "../../public/Whitebackground.png"; // your orange bg with white pattern
+import bgImage from "../../public/whitebackground.png"; // your orange bg with white pattern
 
 const Customized = () => {
   const points = [

@@ -13,8 +13,7 @@ import CommitmentImg from "../../../public/herosection.png";
 
 // Background Images
 import WhatWeDoBg from "../../../public/background.png"; // same for banner & What We Do
-import WhoWeAreBg from "../../../public/Whitebackground.png";
-import CommitmentBg from "../../../public/Whitebackground.png";
+import WhoWeAreBg from "../../../public/whitebackground.png";
 
 const About = () => {
   return (
@@ -167,7 +166,7 @@ const About = () => {
             style={{
               position: "absolute",
               inset: 0,
-              backgroundImage: `url(${CommitmentBg.src})`,
+              backgroundImage: `url(${WhoWeAreBg.src})`,
               backgroundSize: "cover",
               backgroundPosition: "center",
               opacity: 0.18,
