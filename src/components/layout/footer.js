@@ -18,6 +18,7 @@ const Footer = () => {
 
   return (
     <footer className={styles.footer}>
+      {/* footer */}
       <div className={styles.footerContainer}>
         {/* Logo */}
         <div className={styles.footerLogo}>
