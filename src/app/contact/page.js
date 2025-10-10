@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import Navbar from "../../components/layout/navbar"; // ✅ Navbar
-import Footer from "../../components/layout/footer"; // ✅ Footer
+import Navbar from "../../components/layout/navbar"; 
+import Footer from "../../components/layout/footer"; 
 import styles from "../../styles/contact.module.css";
 import bottleImg from "../../../public/herosection.png";
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";

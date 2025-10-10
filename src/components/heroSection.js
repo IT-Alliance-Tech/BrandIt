@@ -2,7 +2,7 @@
 import React from "react";
 import styles from "../styles/heroSection.module.css";
 import Image from "next/image";
-import heroBg from "../../public/heroSection.png";
+import heroBg from "../../public/herosection.png";
 
 export default function HeroSection() {
   return (
