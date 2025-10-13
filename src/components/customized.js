@@ -5,7 +5,7 @@ import Link from "next/link"; // ✅ Import Link
 import styles from "../styles/customized.module.css";
 
 
-import bottleImage from "../../public/herosection.png"; 
+import bottleImage from "../../public/custom.png"; 
 import bgImage from "../../public/whitebackground.png"; 
 
 const Customized = () => {
