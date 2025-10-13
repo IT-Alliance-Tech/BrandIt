@@ -60,6 +60,7 @@
   font-weight: 600;
   transition: color 0.3s ease;
   padding-bottom: 3px;
+  white-space: nowrap; /* Prevent multi-word links from wrapping */
 }
 
 .navLink .underline {
@@ -95,8 +96,11 @@
 
 @media (max-width: 768px) {
   .navbar {
-    flex-direction: column;
+    flex-direction: row; /* Keep everything in a single row */
+    flex-wrap: nowrap;
+    justify-content: space-between;
     padding: 12px 20px;
+    overflow-x: auto; /* Allow horizontal scroll if needed */
   }
 
   .logoContainer .logo {
@@ -104,8 +108,7 @@
   }
 
   .navLinks {
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-wrap: nowrap; /* Prevent wrapping */
     gap: 12px;
   }
 

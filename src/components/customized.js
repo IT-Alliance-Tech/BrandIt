@@ -1,11 +1,12 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link"; // ✅ Import Link
 import styles from "../styles/customized.module.css";
 
-// Import images
+
 import bottleImage from "../../public/herosection.png"; 
-import bgImage from "../../public/whitebackground.png"; // your orange bg with white pattern
+import bgImage from "../../public/whitebackground.png"; 
 
 const Customized = () => {
   const points = [
@@ -23,7 +24,6 @@ const Customized = () => {
       className={styles.customizedSection}
       style={{ backgroundImage: `url(${bgImage.src})` }}
     >
-      {/* ✅ Centered Heading */}
       <h2 className={styles.heading}>
         Customized Water Bottle With QR Code Specialization
       </h2>
@@ -52,9 +52,11 @@ const Customized = () => {
         </div>
       </div>
 
-      {/* ✅ Button moved OUTSIDE to always be center */}
+     
       <div className={styles.buttonContainer}>
-        <button className={styles.readMoreBtn}>READ MORE</button>
+        <Link href="/products#customizeQR">
+          <button className={styles.readMoreBtn}>READ MORE</button>
+        </Link>
       </div>
     </section>
   );

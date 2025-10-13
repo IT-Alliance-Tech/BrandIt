@@ -7,23 +7,19 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import styles from "../../styles/product.module.css";
 
-// === Backgrounds ===
 import whiteBg from "../../../public/whitebackground.png";
 import orangeBg from "../../../public/background.png";
 
-// === Bottle Images ===
 import bottle1 from "../../../public/herosection.png";
 import bottle2 from "../../../public/herosection.png";
 import bottle3 from "../../../public/herosection.png";
 import bottle4 from "../../../public/herosection.png";
 
-// === QR Images ===
 import qr1 from "../../../public/herosection.png";
 import qr2 from "../../../public/herosection.png";
 import qr3 from "../../../public/herosection.png";
 import qr4 from "../../../public/herosection.png";
 
-// === 20L Jar Image ===
 import jar20L from "../../../public/herosection.png";
 
 export default function Products() {
@@ -81,8 +77,9 @@ export default function Products() {
           </motion.div>
         </section>
 
-        {/* ===== SECTION 1: PREMIUM ALKALINE GLASS WATER BOTTLE ===== */}
+        {/* ===== PREMIUM ALKALINE GLASS WATER BOTTLE ===== */}
         <section
+          id="premiumGlass" // ✅ Anchor ID
           className={`${styles.productSection} ${styles.whiteBackground}`}
           style={{ backgroundImage: `url(${whiteBg.src})`, backgroundSize: "cover", backgroundPosition: "center" }}
         >
@@ -134,28 +131,30 @@ export default function Products() {
           </div>
         </section>
 
-        {/* ===== SECTION 2: CUSTOMIZED WATER BOTTLE WITH QR CODE ===== */}
+        {/* ===== CUSTOMIZED WATER BOTTLE WITH QR CODE SPECIALIZATION ===== */}
         <section
+          id="customizeQR" // ✅ Anchor ID
           className={`${styles.productSection} ${styles.orangeBackground}`}
           style={{
-            backgroundImage: `url(${orangeBg.src})`, // use same as banner
+            backgroundImage: `url(${orangeBg.src})`,
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundRepeat: "no-repeat",
             color: "#fff",
             position: "relative",
+            paddingTop: "80px", // ✅ Ensure heading is visible at top
           }}
         >
-          {/* subtle overlay like banner */}
           <div
             style={{
               position: "absolute",
               inset: 0,
-              backgroundColor: "rgba(0,0,0,0.1)", // same subtle opacity as banner
+              backgroundColor: "rgba(0,0,0,0.1)",
               zIndex: 0,
             }}
           />
 
+          {/* Heading moved OUT of absolute/motion wrapper */}
           <motion.h2
             className={styles.mainTitle}
             initial={{ opacity: 0, y: 40 }}
@@ -200,8 +199,9 @@ export default function Products() {
           </div>
         </section>
 
-        {/* ===== SECTION 3: 20 LITER JAR ===== */}
+        {/* ===== 20 LITER JAR ===== */}
         <section
+          id="jar20L" // ✅ Anchor ID
           className={`${styles.productSection} ${styles.whiteBackground}`}
           style={{ backgroundImage: `url(${whiteBg.src})`, backgroundSize: "cover", backgroundPosition: "center" }}
         >

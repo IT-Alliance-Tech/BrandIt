@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link"; 
 import styles from "../styles/glassBottle.module.css";
 import bottleImage from "../../public/herosection.png"; // replace with your bottle image
 import bgImage from "../../public/background.png"; // replace with your background image
@@ -12,7 +13,7 @@ const GlassBottle = () => {
       style={{ backgroundImage: `url(${bgImage.src})` }}
     >
       <div className={styles.contentContainer}>
-        {/* LEFT SIDE */}
+       
         <div className={`${styles.left} ${styles.fadeInLeft}`}>
           <h2 className={styles.heading}>
             Prakruthi Mineral: Event & Celebration Bottles
@@ -31,9 +32,9 @@ const GlassBottle = () => {
           </div>
         </div>
 
-        {/* MIDDLE IMAGE */}
+        
         <div className={`${styles.middle} ${styles.fadeIn}`}>
-          {/* NEW CENTRAL HEADING ABOVE IMAGE */}
+        
           <div className={styles.centralHeadingContainer}>
             <h3>
               <span className={styles.whiteText}>Premium Glass Water Bottle</span>{" "}
@@ -47,10 +48,14 @@ const GlassBottle = () => {
             className={styles.bottleImage}
             priority
           />
-          <button className={styles.readMoreBtn}>Read More</button>
+          
+         
+          <Link href="/products#premiumGlass">
+            <button className={styles.readMoreBtn}>Read More</button>
+          </Link>
         </div>
 
-        {/* RIGHT SIDE */}
+        
         <div className={`${styles.right} ${styles.fadeInRight}`}>
           <p className={styles.rightHeading}>
             <b>Alkaline water</b> is a type of water that has a higher pH level
