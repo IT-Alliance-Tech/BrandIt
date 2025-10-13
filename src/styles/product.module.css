@@ -248,7 +248,7 @@
 }
 
 .jarImage {
-  max-width: 350px; /* slightly reduced to reduce height */
+  max-width: 450px; /* slightly reduced to reduce height */
   width: 100%;
   height: auto;
   border-radius: 15px;

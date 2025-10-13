@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link"; 
 import styles from "../styles/jarSection.module.css";
 
-import mainJarImage from "../../public/herosection.png"; // 20 Liter Jar image
+import mainJarImage from "../../public/can.png"; // 20 Liter Jar image
 import bgImage from "../../public/background.png"; // orange pattern background
 
 const JarSection = () => {

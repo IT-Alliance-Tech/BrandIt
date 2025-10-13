@@ -10,25 +10,26 @@ import styles from "../../styles/product.module.css";
 import whiteBg from "../../../public/whitebackground.png";
 import orangeBg from "../../../public/background.png";
 
-import bottle1 from "../../../public/herosection.png";
-import bottle2 from "../../../public/herosection.png";
-import bottle3 from "../../../public/herosection.png";
-import bottle4 from "../../../public/herosection.png";
+import bottle1 from "../../../public/premium.png";
+import bottle2 from "../../../public/royish.png";
+import bottle3 from "../../../public/royish1.png";
+import bottle4 from "../../../public/royish2.png";
 
-import qr1 from "../../../public/herosection.png";
-import qr2 from "../../../public/herosection.png";
-import qr3 from "../../../public/herosection.png";
-import qr4 from "../../../public/herosection.png";
+import qr1 from "../../../public/square.png";
+import qr2 from "../../../public/square1.png";
+import qr3 from "../../../public/square2.png";
+import qr4 from "../../../public/qrcode.png";
 
-import jar20L from "../../../public/herosection.png";
+import jar20L from "../../../public/can.png";
 
 export default function Products() {
-  const glassBottles = [
-    { title: "PREMIUM ROYISH", img: bottle1 },
-    { title: "ROYISH SIGNATURE", img: bottle2 },
-    { title: "ROYISH ZEN", img: bottle3 },
-    { title: "ROYISH LONGNECK", img: bottle4 },
-  ];
+const glassBottles = [
+  { title: "", img: bottle1 },
+  { title: "", img: bottle2 },
+  { title: "", img: bottle3 },
+  { title: "", img: bottle4 },
+];
+
 
   const qrBottles = [
     { title: "Square - 300ml, 500ml, 1000ml", img: qr1 },

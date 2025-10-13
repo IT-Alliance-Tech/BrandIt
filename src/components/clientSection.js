@@ -4,20 +4,28 @@ import React from "react";
 import Image from "next/image";
 import styles from "../styles/clientSection.module.css";
 
-// Import your logos
-import nano from "../../public/herosection.png";
-// Import your background image
-import background from "../../public/background.png"; // replace with your image
+// Import logos
+import logo1 from "../../public/logo1.png";
+import logo2 from "../../public/logo2.png";
+import logo3 from "../../public/logo3.png";
+import logo4 from "../../public/logo4.png";
+import logo5 from "../../public/logo5.png";
+import logo6 from "../../public/logo6.png";
+import logo7 from "../../public/logo7.png";
+import logo8 from "../../public/logo8.png";
+
+// Background
+import background from "../../public/background.png";
 
 const clients = [
-  { src: nano, alt: "Nano Hospitals" },
-  { src: nano, alt: "Greenview Partnering Wellness" },
-  { src: nano, alt: "Kasipu" },
-  { src: nano, alt: "Padkashala" },
-  { src: nano, alt: "Naga's" },
-  { src: nano, alt: "Bhishmas Restaurant" },
-  { src: nano, alt: "Magari Furniture" },
-  { src: nano, alt: "Bubble Time" },
+  { src: logo1, alt: "Nano Hospitals" },
+  { src: logo2, alt: "Greenview Partnering Wellness" },
+  { src: logo3, alt: "Kasipu" },
+  { src: logo4, alt: "Padkashala" },
+  { src: logo5, alt: "Naga's" },
+  { src: logo6, alt: "Bhishmas Restaurant" },
+  { src: logo7, alt: "Magari Furniture" },
+  { src: logo8, alt: "Bubble Time" },
 ];
 
 const ClientSection = () => {
@@ -35,10 +43,21 @@ const ClientSection = () => {
       <p className={styles.subtitle}>
         From boardrooms to banquets — we’re their hydration partner.
       </p>
+
       <div className={styles.grid}>
         {clients.map((client, index) => (
-          <div key={index} className={styles.card}>
-            <Image src={client.src} alt={client.alt} width={100} height={100} />
+          <div key={index} className={`${styles.card} ${styles.fadeIn}`}>
+            <div className={styles.logoCircle}>
+              <div className={styles.logoWrapper}>
+                <Image
+                  src={client.src}
+                  alt={client.alt}
+                  className={styles.logoImage}
+                  fill
+                  sizes="150px"
+                />
+              </div>
+            </div>
           </div>
         ))}
       </div>

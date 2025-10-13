@@ -11,9 +11,9 @@ import styles from "../../styles/whyChooseUs.module.css";
 // Images
 import orangeBg from "../../../public/background.png";
 import whiteBg from "../../../public/whitebackground.png";
-import bottlesTop from "../../../public/herosection.png";
-import bottlesBottom from "../../../public/herosection.png";
-import capsImage from "../../../public/herosection.png";
+import bottlesTop from "../../../public/whyus.png";
+import bottlesBottom from "../../../public/whyus1.png";
+import capsImage from "../../../public/caps.png";
 
 const WhyChooseUs = () => {
   const pointsTop = [
